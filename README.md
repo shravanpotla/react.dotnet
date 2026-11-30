@@ -75,7 +75,7 @@ cd server/AuthApi
 
 # Secrets live outside the project folder, so they cannot be committed.
 dotnet user-secrets set "ConnectionStrings:Neon" \
-  "Host=ep-cool-name-123456.ap-southeast-1.aws.neon.tech;Database=neondb;Username=neondb_owner;Password=YOUR_PASSWORD;SSL Mode=Require"
+  "postgresql://neondb_owner:npg_yn9xh4SQjafp@ep-autumn-credit-bdcroanf-pooler.c-8.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require"
 
 dotnet user-secrets set "Jwt:SigningKey" "$(openssl rand -base64 48)"
 
